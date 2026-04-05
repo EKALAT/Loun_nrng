@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reels Downloader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <div class="logo-box">
+        <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+        </svg>
+      </div>
+      <h1>Reels Downloader</h1>
+      <p class="subtitle">Dán link Facebook hoặc Instagram Reel</p>
+    </div>
+
+    <!-- Form -->
+    <form id="download-form" autocomplete="off">
+      <div class="input-wrap">
+        <input
+          type="text"
+          id="url-input"
+          placeholder="https://www.facebook.com/share/r/..."
+          spellcheck="false"
+          required
+        >
+        <button type="button" id="paste-btn" title="Dán từ clipboard">
+          <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+          </svg>
+        </button>
+      </div>
+      <button type="submit" id="download-btn">
+        <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+        </svg>
+        <span>Download Video</span>
+      </button>
+    </form>
+
+    <!-- Status -->
+    <div id="status-box" class="status-box hidden">
+      <div id="status-icon"></div>
+      <p id="status-text"></p>
+    </div>
+
+    <!-- Tip -->
+    <p class="tip">Mẹo: Hãy đăng nhập Facebook/Instagram trên trình duyệt trước để tải được video.</p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
