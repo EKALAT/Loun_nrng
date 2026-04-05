@@ -45,7 +45,11 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       if (response && response.success) {
-        showStatus('Tải xuống đã bắt đầu! Kiểm tra thư mục Downloads.', 'success');
+        if (response.recording) {
+          showStatus('Đang ghi hình video trực tiếp từ Facebook (chờ video phát xong, file sẽ tự tải về dạng .webm). Đừng đóng trình duyệt!', 'success');
+        } else {
+          showStatus('Tải xuống đã bắt đầu! Kiểm tra thư mục Downloads.', 'success');
+        }
       } else {
         showStatus((response && response.error) || 'Không tìm thấy video.', 'error');
       }
